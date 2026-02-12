@@ -11,7 +11,7 @@ import {
 
 export const navLists = ["Store", "Mac", "iPhone", "Support"];
 
-export const hightlightsSlides = [
+export const highlightsSlides = [
   {
     id: 1,
     textLists: [
@@ -19,13 +19,13 @@ export const hightlightsSlides = [
       "Game‑changing chip.",
       "Groundbreaking performance.",
     ],
-    video: "/assets/videos/highlight-first.mp4",
+    video: highlightFirstVideo,
     videoDuration: 4,
   },
   {
     id: 2,
     textLists: ["Titanium.", "So strong. So light. So Pro."],
-    video: "/assets/videos/highlight-sec.mp4",
+    video: highlightSecondVideo,
     videoDuration: 5,
   },
   {
@@ -35,13 +35,13 @@ export const hightlightsSlides = [
       "longest optical zoom in",
       "iPhone ever. Far out.",
     ],
-    video: "/assets/videos/highlight-third.mp4",
+    video: highlightThirdVideo,
     videoDuration: 2,
   },
   {
     id: 4,
     textLists: ["All-new Action button.", "What will yours do?."],
-    video: "/assets/videos/highlight-fourth.mp4",
+    video: highlightFourthVideo,
     videoDuration: 3.63,
   },
 ];

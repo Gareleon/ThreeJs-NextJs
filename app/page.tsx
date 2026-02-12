@@ -1,7 +1,7 @@
 import Hero from "@/components/Hero";
 import Highlights from "@/components/Highlights";
+import Model from "@/components/Model";
 import Navbar from "@/components/Navbar";
-import Image from "next/image";
 
 export default function Home() {
   return (
@@ -9,6 +9,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Highlights />
+      <Model />
     </main>
   );
 }
